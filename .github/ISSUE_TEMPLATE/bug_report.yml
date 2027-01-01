@@ -1,0 +1,36 @@
+name: Bug report
+description: A reproducible issue with an AP TOOLS Free command
+title: "[Bug] "
+body:
+  - type: input
+    id: command
+    attributes:
+      label: AP command
+      placeholder: APCOTX
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: AutoCAD version/edition, OS, language
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps using a fictitious or non-confidential example
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: checkboxes
+    id: confidentiality
+    attributes:
+      label: Data safety
+      options:
+        - label: I have not included client drawings, secrets or material I cannot share.
+          required: true

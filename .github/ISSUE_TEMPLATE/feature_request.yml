@@ -1,0 +1,16 @@
+name: Feature request
+description: A practical engineering workflow improvement
+title: "[Feature] "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Engineering task and current manual workflow
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: Expected result with a fictitious example
+    validations:
+      required: true

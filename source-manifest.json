@@ -1,0 +1,62 @@
+{
+  "basis": "AP TOOLS Free version 2 (2026-11-01)",
+  "status": "release preparation",
+  "sources": [
+    {
+      "command": "APCOTX",
+      "file": "lisp/AP_CopyText.lsp",
+      "bytes": 5739,
+      "sha256": "fa8f2f05cec00be0f38547eb917c65111ff893f516142799b3f14ffbb78d4d0e"
+    },
+    {
+      "command": "APROTMULT",
+      "file": "lisp/AP_RotateMulti.lsp",
+      "bytes": 4855,
+      "sha256": "1a1afb9f537d552a5bf58956e28c3521d98fdc9af549994fa3964ca3c1089c2f"
+    },
+    {
+      "command": "APEMPTY",
+      "file": "lisp/AP_ShowEmptyAttribs.lsp",
+      "bytes": 5156,
+      "sha256": "428fc6b9a4912cc3131376a3f33540f06e82bc31e240c586b1998f6d32f4a74a"
+    },
+    {
+      "command": "APPURGE",
+      "file": "lisp/AP_PurgeAttribs.lsp",
+      "bytes": 2103,
+      "sha256": "b698a52469712e75e2cd63f6669941564ec9aa765dcd53d8892c015a6370e6b7"
+    },
+    {
+      "command": "APSLA",
+      "file": "lisp/AP_SmartLeader.lsp",
+      "bytes": 19508,
+      "sha256": "9ae75e0ad999c53536ec3d32ecb3c1a1b606cc564ee6ceca55947132d22d6120"
+    },
+    {
+      "command": "APLAYOUTS",
+      "file": "lisp/AP_CountLayouts.lsp",
+      "bytes": 9618,
+      "sha256": "e385d58c3ce0a4d3c4d762eedd20fda6c0205e86164288e0fffb44a9c87954cf"
+    },
+    {
+      "command": "APFIELDS",
+      "file": "lisp/AP_UpdateFields.lsp",
+      "bytes": 4243,
+      "sha256": "7101e47cf425db130489a24e4bb235957f49d9df341b4ea6bdd456feb6efef7e"
+    },
+    {
+      "command": "APSUM",
+      "file": "lisp/AP_SumText.lsp",
+      "bytes": 9211,
+      "sha256": "19014bd2ccb1549ff95ecd35abfb078b62a94a80b3a9cfb94d590198b1753a6e"
+    },
+    {
+      "command": "APROUND",
+      "file": "lisp/AP_RoundNumbers.lsp",
+      "bytes": 8622,
+      "sha256": "bca360c121c3c273827aff9b4f1cc605de44ee54c32d0d620e4e36475d74e332"
+    }
+  ],
+  "release_version": "v1.0.0",
+  "license": "MIT"
+}

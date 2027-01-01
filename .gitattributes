@@ -1,0 +1,6 @@
+# Preserve reviewed LSP bytes (hashes and legacy encoding) across platforms.
+*.lsp -text
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
