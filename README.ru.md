@@ -7,6 +7,8 @@
 
 > [Лицензия MIT](LICENSE).
 
+**[Скачать AP TOOLS Free v1.0.0 (ZIP)](https://github.com/pnonomarevartem-cloud/AP-TOOLS-Free/releases/download/v1.0.0/AP-TOOLS-Free-v1.0.0.zip)**
+
 ## Инструменты
 
 | Команда | Исходник | Назначение |
@@ -23,7 +25,7 @@
 
 ## Быстрый старт
 
-1. После публикации релиза скачайте комплект и распакуйте папку `lisp/` в постоянное доверенное расположение.
+1. [Скачайте ZIP-архив релиза](https://github.com/pnonomarevartem-cloud/AP-TOOLS-Free/releases/download/v1.0.0/AP-TOOLS-Free-v1.0.0.zip) и распакуйте папку `lisp/` в постоянное доверенное расположение.
 2. В AutoCAD для Windows введите `_APPLOAD` (ПРИЛОЖЗАГР), выберите нужный LSP и загрузите.
 3. Введите команду из таблицы. Сначала испытайте на копии DWG, особенно массовые операции.
 

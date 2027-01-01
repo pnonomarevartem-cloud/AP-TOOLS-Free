@@ -7,6 +7,8 @@ Nine standalone AutoLISP utilities for everyday CAD workflows. Built around prac
 
 > Licensed under the [MIT License](LICENSE).
 
+**[Download AP TOOLS Free v1.0.0 (ZIP)](https://github.com/pnonomarevartem-cloud/AP-TOOLS-Free/releases/download/v1.0.0/AP-TOOLS-Free-v1.0.0.zip)**
+
 ## Tools
 
 | Command | Source | Purpose |
@@ -23,7 +25,7 @@ Nine standalone AutoLISP utilities for everyday CAD workflows. Built around prac
 
 ## Quick start
 
-1. Download the source package when a release is published. Extract the `lisp/` folder to a permanent, trusted location.
+1. [Download the release ZIP](https://github.com/pnonomarevartem-cloud/AP-TOOLS-Free/releases/download/v1.0.0/AP-TOOLS-Free-v1.0.0.zip). Extract the `lisp/` folder to a permanent, trusted location.
 2. In AutoCAD for Windows enter `_APPLOAD`, choose the required LSP file and load it.
 3. Enter the command from the table. Use a disposable copy first, especially for bulk changes.
 
